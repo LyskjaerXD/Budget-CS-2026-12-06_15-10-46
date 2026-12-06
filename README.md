@@ -108,3 +108,4 @@ Add references to external assets, packages, tutorials and other resources used 
 
 - Unity AI Navigation documentation: https://docs.unity3d.com/Packages/com.unity.ai.navigation@latest
 - Unity ProBuilder documentation: https://docs.unity3d.com/Packages/com.unity.probuilder@latest
+- FPS full game tutorial: https://youtube.com/playlist?list=PLtLToKUhgzwm1rZnTeWSRAyx9tl8VbGUE&si=zQMBhbhEKPjHeCHp
