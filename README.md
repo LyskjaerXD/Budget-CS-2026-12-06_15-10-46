@@ -1,6 +1,6 @@
 # BUDGET CS – Mini Project
 
-![Gameplay Screenshot](Images/gameplay.png)
+![Gameplay Screenshot](CS.png)
 
 ## Overview of the Game
 
